@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">STK Terminal</string>
+
+    <!--
+      এই ঠিকানাটা আপনার আসল Netlify সাইটের ঠিকানা দিয়ে বদলে দিন।
+      শেষে slash (/) থাকা জরুরি।
+    -->
+    <string name="default_site_url">https://incandescent-mooncake-59ddb2.netlify.app/</string>
+</resources>
